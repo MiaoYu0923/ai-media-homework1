@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    1.9155,
+    1.9416,
+    2.0348,
+    2.0445,
+    1.9736,
+    2.1036,
+    1.943,
+    2.0191,
+    2.086,
+    2.3033
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "A premium reusable stainless steel water bottle for a fictional sustainable lifestyle brand, placed on a clean cream-coloured surface, soft natural daylight, subtle sage green background, minimalist commercial product photography, elegant composition, realistic materials, high-end Instagram advertising aesthetic, no text, no logo, square image",
+    "seed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 256806,
+      "sha256": "65ec8b872a2d2128abb15fd4dc8041d34ed641179c855de1ff0b7ee1766e1cf6"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 219767,
+      "sha256": "43a93c6c1dcda136016c3cfa20a9f828bbc65a52c7d1ee85aec12e140592b24a"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 231028,
+      "sha256": "ab2ae2ba538230f3a430ddf24447ffb3e2d06dccdce98c4c815e22c3989fc6f1"
+    },
+    {
+      "file": "asset-003.png",
+      "bytes": 236571,
+      "sha256": "43d7cf791af0346d56601b6e328fe2750bf6f676d242668f288a90e2e6baecfd"
+    },
+    {
+      "file": "asset-004.png",
+      "bytes": 233444,
+      "sha256": "bbd4afcaaea5a37bca0ba62a215900623c2be28f24e02ca0aaaa788089e7aafb"
+    },
+    {
+      "file": "asset-005.png",
+      "bytes": 257650,
+      "sha256": "f98e99e9a889f32c38dd8485dd15103acb4dc72986ae2646d7ad952856734e6d"
+    },
+    {
+      "file": "asset-006.png",
+      "bytes": 249990,
+      "sha256": "c58650c9429129c00f927eaaf588605ce58b64dd709f8289256852b4fabaedb6"
+    },
+    {
+      "file": "asset-007.png",
+      "bytes": 251973,
+      "sha256": "b845168233ad9208550236a6350d52ad11654628498a4e0836430b811859bd07"
+    },
+    {
+      "file": "asset-008.png",
+      "bytes": 257606,
+      "sha256": "522cab97dc8586d5759e122c577c866fdd01f0f73eade8a2f4ec4c41d36f57a8"
+    },
+    {
+      "file": "asset-009.png",
+      "bytes": 295366,
+      "sha256": "25f9d0ec91627f7916f36ca809751594345c296b31ae16f854357a2593407d2b"
+    }
+  ],
+  "status": "completed"
+}
